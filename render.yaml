@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: questai-frontend
+    plan: free
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false
